@@ -1,0 +1,4 @@
+This project contains Software & Hardware developing part.
+In this Github, I'll especially contain Software(AI) part.
+
+Used code is for Matlab, and estimated Due date is mid-late June
